@@ -1,22 +1,12 @@
 <div class="py-5" style="background-color: #E5E5E5;">
     <div class="container">
         <div class="row">
-            <!-- <div class="col-md-2">
-                <h4 class="text-danger fw-bold">NoiThatViet</h4>
-                <div class="underline mb-2"></div>
-
-                <a href="index.php" class="text-dark"><i class="fa fa-angle-right"> Trang chủ</i></a><br>
-                <a href="category.php" class="text-dark"><i class="fa fa-angle-right"> Danh mục</i></a><br>
-                <a href="regiser.php" class="text-dark"><i class="fa fa-angle-right"> Đăng ký</i></a><br>
-                <a href="login.php" class="text-dark"><i class="fa fa-angle-right"> Đăng nhập</i></a>
-
-            </div> -->
             <div class="col-md-3 text-white">
                 <h4 class="text-danger fw-bold">Địa chỉ</h4>
                 <div class="underline mb-2"></div>
-                <p class="text-dark"> To 9 - Ap 4 - Tan Thanh - Cai Be - Tien Giang - Viet Nam</p>
-                <a href="+84 372432119"><i class="fa fa-phone"></i> +84 372432119</a><br>
-                <a href="noithatviet@hotro.com"><i class="fa fa-envelope"></i> noithatviet@hotro.com</a>
+                <p class="text-dark"> 12 Nguyễn Văn Bảo - P4 - Gò Vấp - Tp.HCM</p>
+                <a href="+84 90000000"><i class="fa fa-phone"></i> +84 90000000</a><br>
+                <a href="noithatviet@hotro.com"><i class="fa fa-envelope"></i> thoitrangviet@hotro.com</a>
             </div>
 
             <div class="col-md-4">

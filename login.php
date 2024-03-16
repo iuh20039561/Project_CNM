@@ -82,7 +82,7 @@ include('includes/header.php');
         showPasswordCheckbox.addEventListener('change', function () {
             if (showPasswordCheckbox.checked) {
                 passwordInput.type = "text";
-            } else {
+            } else {x
                 passwordInput.type = "password";
             }
         });
